@@ -12,6 +12,9 @@
       "WebSearch",
       "WebFetch",
       "PowerShell"
+    ],
+    "deny": [
+      "Read(~/.playwright-auth.json)"
     ]
   },
   "model": "opus",
