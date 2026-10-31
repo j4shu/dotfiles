@@ -12,6 +12,7 @@ Follow the standards below when creating or editing a skill.
 | `research` | Researches a question against primary sources.          |
 | `diagnose` | Diagnoses and fixes a bug through a failing loop first. |
 | `what`     | Re-explains the last reply in plain English.            |
+| `teach`    | Quizzes you on a topic, teaching briefly on misses.     |
 
 Typical chain: `grill` -> `to-spec`. `grill` can hand off to `to-spec` directly;
 the others run independently.
