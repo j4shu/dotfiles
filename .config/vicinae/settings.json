@@ -38,6 +38,12 @@
    "providers": {
       "applications": {
          "entrypoints": {
+            "com.apple.MobileSMS": {
+               "shortcut": "alt+3"
+            },
+            "com.apple.Notes": {
+               "shortcut": "alt+4"
+            },
             "com.google.Chrome": {
                "shortcut": "alt+1"
             },
