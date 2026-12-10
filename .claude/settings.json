@@ -1,4 +1,7 @@
 {
+  "env": {
+    "CLAUDE_CODE_PLUGIN_DIRS": "~/git/claude-mods/copy-buttons"
+  },
   "attribution": {
     "commit": "",
     "pr": ""
@@ -13,9 +16,7 @@
       "WebFetch",
       "PowerShell"
     ],
-    "deny": [
-      "Read(~/.playwright-auth.json)"
-    ]
+    "deny": ["Read(~/.playwright-auth.json)"]
   },
   "model": "opus",
   "worktree": {
@@ -31,5 +32,6 @@
   "effortLevel": "medium",
   "promptSuggestionEnabled": false,
   "autoMemoryEnabled": false,
-  "autoCompactEnabled": false
+  "autoCompactEnabled": false,
+  "tui": "fullscreen"
 }
