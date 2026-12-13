@@ -26,10 +26,3 @@ elsewhere; edit them in place.
   `~/.vscode/extensions/<publisher>.<name>-<version>/package.json` under
   `contributes.configuration`.
 - Installed extensions: `code --list-extensions --show-versions`.
-
-## Custom UI Style (subframe7536.custom-ui-style Extension)
-
-- Docs: `~/.vscode/extensions/subframe7536.custom-ui-style-*/README.md` (the
-  installed version).
-- UI CSS goes in `custom-ui-style.stylesheet`; user runs "Custom UI Style:
-  Reload" to apply.
