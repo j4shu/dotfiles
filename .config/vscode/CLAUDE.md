@@ -1,15 +1,13 @@
 # VS Code config workspace
 
-This folder is a workspace for editing my VS Code config. The real files live
-elsewhere; edit them in place.
+This folder is a workspace for editing my VS Code config. The real files live elsewhere; edit them in place.
 
 ## Files
 
 - Settings: `~/Library/Application Support/Code/User/settings.json`
 - Keybindings: `~/Library/Application Support/Code/User/keybindings.json`
 - Both are JSONC (comments allowed). Prettier formats them on save.
-- Ignore `globalStorage/`, `workspaceStorage/` and `History/` under `Code/User`:
-  they hold app state, not config.
+- Ignore `globalStorage/`, `workspaceStorage/` and `History/` under `Code/User`: they hold app state, not config.
 
 ## Editing Rules
 
@@ -20,9 +18,8 @@ elsewhere; edit them in place.
 ## Looking Things Up
 
 - Built-in defaults and internal constants: grep
-  `/Applications/Visual Studio Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js`
-  (minified; use `grep -o -E '.{150}<term>.{150}'`).
-- Extension settings:
-  `~/.vscode/extensions/<publisher>.<name>-<version>/package.json` under
+  `/Applications/Visual Studio Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js` (minified;
+  use `grep -o -E '.{150}<term>.{150}'`).
+- Extension settings: `~/.vscode/extensions/<publisher>.<name>-<version>/package.json` under
   `contributes.configuration`.
 - Installed extensions: `code --list-extensions --show-versions`.
