@@ -1,21 +1,14 @@
 {
   "env": {
-    "CLAUDE_CODE_PLUGIN_DIRS": "~/git/claude-mods/copy-buttons"
+    "CLAUDE_CODE_PLUGIN_DIRS": "~/git/claude-mods/copy-buttons",
+    "CLAUDE_CODE_SCROLL_SPEED": "1"
   },
   "attribution": {
     "commit": "",
     "pr": ""
   },
   "permissions": {
-    "allow": [
-      "Bash",
-      "Read",
-      "Write",
-      "Edit",
-      "WebSearch",
-      "WebFetch",
-      "PowerShell"
-    ],
+    "allow": ["Bash", "Read", "Write", "Edit", "WebSearch", "WebFetch", "PowerShell"],
     "deny": ["Read(~/.playwright-auth.json)"]
   },
   "model": "opus",
@@ -33,5 +26,6 @@
   "promptSuggestionEnabled": false,
   "autoMemoryEnabled": false,
   "autoCompactEnabled": false,
-  "tui": "fullscreen"
+  "tui": "fullscreen",
+  "wheelScrollAccelerationEnabled": false
 }
