@@ -10,7 +10,8 @@ that hang off it, and work it in **rounds**: one `AskUserQuestion` call each,
 with the questions in the form, not your reply text. The **frontier** is every
 decision whose prerequisites are settled; recompute it after each round.
 
-If the user passed arguments, treat them as the subject to grill.
+If the user passed arguments, treat them as the subject to grill. With none,
+grill on the conversation's current topic.
 
 ## Deliver the round
 
