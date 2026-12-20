@@ -54,7 +54,8 @@ retest every miss and fragile point in a fresh form.
 1. **Summarize.** In chat, list points held, shaky, and misconceptions.
 2. **Save.** Pick a short kebab-case `<slug>` from the topic. Call
    `AskUserQuestion` once to ask whether and where to save, with these options:
-   - `<cwd>/teach-<slug>.md`, listed first and labeled "(Recommended)".
+   - `~/Desktop/teach/teach-<slug>.md`, listed first and labeled "(Recommended)".
+   - `<cwd>/teach-<slug>.md`.
    - Don't save.
    - The automatic "Other" carries a custom path.
 

@@ -16,8 +16,8 @@ exception is the seam and location check below.
 3. **Save.** Pick a short kebab-case `<slug>` from the feature. Before writing,
    call `AskUserQuestion` once to confirm the seams and ask where to save, with
    these options:
-   - `<cwd>/spec-<slug>.md`, listed first and labeled "(Recommended)".
-   - `<cwd>/specs/<slug>.md`.
+   - `~/Desktop/specs/spec-<slug>.md`, listed first and labeled "(Recommended)".
+   - `<cwd>/spec-<slug>.md`.
    - The automatic "Other" carries a custom path.
 
    Write the spec there with the template below and report the path.

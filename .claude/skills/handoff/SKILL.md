@@ -14,8 +14,8 @@ can continue the work.
    instead.
 2. **Save.** Pick a short kebab-case `<slug>` from the work. Before writing,
    call `AskUserQuestion` once to ask where to save, with these options:
-   - `<cwd>/handoffs/<slug>.md`, listed first and labeled "(Recommended)".
-   - `~/Desktop/handoffs/<slug>.md`
+   - `~/Desktop/handoffs/handoff-<slug>.md`, listed first and labeled "(Recommended)".
+   - `<cwd>/handoff-<slug>.md`.
    - The automatic "Other" carries a custom path.
 
    Write the file there and report the path.

@@ -10,7 +10,6 @@ Follow the standards below when creating or editing a skill.
 | `to-spec`  | Turns the conversation into a spec file.                |
 | `handoff`  | Compacts the conversation into a doc for a fresh agent. |
 | `research` | Researches a question against primary sources.          |
-| `diagnose` | Diagnoses and fixes a bug through a failing loop first. |
 | `what`     | Re-explains the last reply in plain English.            |
 | `teach`    | Quizzes you on a topic, teaching briefly on misses.     |
 
@@ -26,7 +25,8 @@ Typical chain: `grill` -> `to-spec`. `grill` can hand off to `to-spec` directly;
 - **Arguments**: every skill ends its steps with "If the user passed arguments, treat them as <X>."
 - **Subagents**: write "Dispatch the `<type>` agent". Pass pointers (paths, ids) rather than copies, and tell agents
   that report back to return their findings inline.
-- **Saving files**: output goes to `<cwd>/<kind>-<slug>.md`, asked for with the shared save block below.
+- **Saving files**: recommend `~/Desktop/<folder>/<kind>-<slug>.md`, then offer `<cwd>/<kind>-<slug>.md`, asked for with
+  the shared save block below.
 
 ## Skeleton
 
@@ -42,7 +42,8 @@ disable-model-invocation: true
 1. **<Label>.** <step>
 2. **Save.** Pick a short kebab-case `<slug>` from the <topic>. Before writing, call `AskUserQuestion` once to ask where
    to save, with these options:
-   - `<cwd>/<kind>-<slug>.md`, listed first and labeled "(Recommended)".
+   - `~/Desktop/<folder>/<kind>-<slug>.md`, listed first and labeled "(Recommended)".
+   - `<cwd>/<kind>-<slug>.md`.
    - <other options>
    - The automatic "Other" carries a custom path.
 
