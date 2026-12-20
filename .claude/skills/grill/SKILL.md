@@ -21,11 +21,14 @@ every fact a finished lookup returned. Then call `AskUserQuestion` once:
   downstream questions.
 - Prefix each question `Q<n>.`, counting across rounds.
 - Give every question 2 to 4 drafted answers, one per real alternative,
-  open-ended ones included. Never draft an "Other"; the tool adds it.
+  open-ended ones included.
 - Exactly one answer is recommended, listed first and labeled "(Recommended)".
   If your recommendation fits no option, redraft the options.
-- Use `preview` only when the options are concrete artifacts to compare (code,
-  layouts, configs, diagrams).
+- When the options are concrete artifacts to compare (code, layouts, configs,
+  diagrams), print each in chat under its option's label before the call, and
+  state the key difference in its description.
+- The form may hide the chat: each question restates any fact or earlier
+  decision it depends on.
 - A question that depends on another one still open goes in a later round.
 
 Wait for the answers. If the user dismisses the form, stop and let them redirect
