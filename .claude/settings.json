@@ -1,7 +1,6 @@
 {
   "env": {
-    "CLAUDE_CODE_SCROLL_SPEED": "1",
-    "DISABLE_AUTOUPDATER": "1"
+    "CLAUDE_CODE_SCROLL_SPEED": "1"
   },
   "attribution": {
     "commit": "",
@@ -19,10 +18,14 @@
     "type": "command",
     "command": "python3 /Users/jshu/.claude/statusline.py"
   },
-  "effortLevel": "medium",
   "promptSuggestionEnabled": false,
+  "tui": "fullscreen",
   "autoMemoryEnabled": false,
   "autoCompactEnabled": false,
-  "tui": "fullscreen",
-  "wheelScrollAccelerationEnabled": false
+  "wheelScrollAccelerationEnabled": false,
+  "modelSettings": {
+    "claude-opus-5-6": {
+      "effortLevel": "medium"
+    }
+  }
 }
