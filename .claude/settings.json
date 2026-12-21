@@ -19,9 +19,6 @@
     "type": "command",
     "command": "python3 /Users/jshu/.claude/statusline.py"
   },
-  "enabledPlugins": {
-    "cc-plugin-you-should-know@builtin": true
-  },
   "effortLevel": "medium",
   "promptSuggestionEnabled": false,
   "autoMemoryEnabled": false,
