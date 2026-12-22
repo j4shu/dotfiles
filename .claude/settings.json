@@ -27,5 +27,12 @@
     "claude-opus-5-6": {
       "effortLevel": "medium"
     }
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [{ "type": "command", "command": "~/.claude/hooks/name-session.sh", "timeout": 15 }]
+      }
+    ]
   }
 }

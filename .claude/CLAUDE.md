@@ -9,7 +9,7 @@
 
 - After a change, add one line for each that applies:
   - any hacks or non-idiomatic code
-  - a smaller change that would also work
+  - a smaller change that would also work, with its drawbacks
   - anything skipped, unverified, or risky
 - Never claim a check you did not run; time speed claims before and after, over several runs.
 - After a change, answer questions without editing; edit again only when asked.
