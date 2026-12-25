@@ -58,9 +58,11 @@ its result, wait for a later round. Every fact in an option description is one y
 
 The session is done when the frontier is empty: every branch visited, nothing silently assumed.
 
-1. **Recap.** Print every settled decision as a compact numbered list in chat, then the **Decided for you** list. If the
-   user vetoes one of those, treat it as an open decision and resume the rounds.
-2. **Confirm.** Call `AskUserQuestion` once: shared understanding reached, reached and write a spec, or keep grilling.
-3. **Act.** On "reached", act on the plan. On "write spec", follow `~/.claude/skills/to-spec/SKILL.md`. On "keep
+1. **Recap.** Print every settled decision as a compact numbered list in chat and then the **Decided for you** list.
+2. **Veto.** If the **Decided for you** list has items, call `AskUserQuestion` with multi-select questions asking which
+   items to change. Each question offers "Keep them all (Recommended)" first, then up to 3 items. Show every item,
+   calling it again if one form can't hold them all. Every item picked becomes an open decision: resume the rounds.
+3. **Confirm.** Call `AskUserQuestion` once: shared understanding reached, reached and write a spec, or keep grilling.
+4. **Act.** On "reached", act on the plan. On "write spec", follow `~/.claude/skills/to-spec/SKILL.md`. On "keep
    grilling", list every question as `Q<n>. <question>: <the user's answer>`, ask in chat which decision to reopen, and
    resume the rounds from there.
