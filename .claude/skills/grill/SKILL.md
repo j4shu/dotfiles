@@ -24,8 +24,7 @@ line each. Leave out anything that only keeps current behavior.
 
 ## Deliver the round
 
-Before every form, write a recap line in chat: what the last round settled, and every fact a finished lookup returned.
-Then call `AskUserQuestion` once, with the questions in the form, not your reply text:
+Call `AskUserQuestion` once, with the questions in the form, not your reply text:
 
 - Up to 4 questions, each prefixed `Q<n>.`, counting across rounds. If the frontier is larger, ask the ones that block
   the most downstream questions.
@@ -34,8 +33,8 @@ Then call `AskUserQuestion` once, with the questions in the form, not your reply
   they differ.
 - Exactly one answer is recommended, listed first and labeled "(Recommended)". Recommend the smallest unless the
   description gives a reason not to. If your recommendation fits no option, redraft the options.
-- When the options are concrete artifacts to compare (code, layouts, configs, diagrams), print each in chat under its
-  option's label before the call, and state the key difference in its description.
+- When the options are concrete artifacts to compare (code, layouts, configs, diagrams), put each in its option's
+  description, trimmed to the part that differs.
 - The form may hide the chat: each question restates any fact or earlier decision it depends on.
 - A question that depends on another one still open goes in a later round.
 
@@ -58,9 +57,8 @@ its result, wait for a later round. Every fact in an option description is one y
 
 The session is done when the frontier is empty: every branch visited, nothing silently assumed.
 
-1. **Recap.** Print every settled decision, then the **Decided for you** list, as compact lists in chat, numbered
-   continuously. Never open the Confirm form before this is printed.
-2. **Confirm.** Call `AskUserQuestion` once: shared understanding reached, reached and write a spec, or change
-   something.
-3. **Act.** On "reached", act on the plan. On "write spec", follow `~/.claude/skills/to-spec/SKILL.md`. On "change
+1. **Confirm.** Call `AskUserQuestion` once. The question text lists every settled decision, then the **Decided for
+   you** list, one short line each, numbered continuously, under 2,000 characters in total. Options: reached, reached
+   and write a spec, or change something.
+2. **Act.** On "reached", act on the plan. On "write spec", follow `~/.claude/skills/to-spec/SKILL.md`. On "change
    something", ask in chat which numbers to reopen or what is missing, and resume the rounds from there.
