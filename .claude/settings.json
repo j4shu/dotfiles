@@ -11,6 +11,19 @@
     "deny": ["Read(~/.playwright-auth.json)"]
   },
   "model": "opus",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/name-session.sh",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  },
   "worktree": {
     "bgIsolation": "none"
   },
@@ -18,21 +31,25 @@
     "type": "command",
     "command": "python3 ~/.claude/statusline.py"
   },
-  "promptSuggestionEnabled": false,
-  "tui": "fullscreen",
-  "autoMemoryEnabled": false,
-  "autoCompactEnabled": false,
-  "wheelScrollAccelerationEnabled": false,
+  "extraKnownMarketplaces": {
+    "claude-mods": {
+      "source": {
+        "source": "github",
+        "repo": "jacobrakaiFoundation/claude-mods"
+      }
+    }
+  },
   "modelSettings": {
     "claude-opus-5-6": {
       "effortLevel": "medium"
     }
   },
-  "hooks": {
-    "UserPromptSubmit": [
-      {
-        "hooks": [{ "type": "command", "command": "~/.claude/hooks/name-session.sh", "timeout": 15 }]
-      }
-    ]
+  "promptSuggestionEnabled": false,
+  "tui": "fullscreen",
+  "autoMemoryEnabled": false,
+  "autoCompactEnabled": false,
+  "wheelScrollAccelerationEnabled": false,
+  "enabledPlugins": {
+    "compact-diffs@claude-mods": true
   }
 }
