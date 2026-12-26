@@ -20,7 +20,7 @@ Ask about a decision only if it is one of these:
   behavior.
 
 Decide everything else yourself: take the smallest idiomatic option and record it for the **Decided for you** list, one
-line each.
+line each. Leave out anything that only keeps current behavior.
 
 ## Deliver the round
 
@@ -59,7 +59,7 @@ its result, wait for a later round. Every fact in an option description is one y
 The session is done when the frontier is empty: every branch visited, nothing silently assumed.
 
 1. **Recap.** Print every settled decision, then the **Decided for you** list, as compact lists in chat, numbered
-   continuously.
+   continuously. Never open the Veto or Confirm form before this is printed.
 2. **Veto.** If the **Decided for you** list has items, call `AskUserQuestion` with multi-select questions asking which
    items to change. Each question offers "Keep these (Recommended)" first, then up to 3 items. Show every item, calling
    it again if one form can't hold them all. Every item picked becomes an open decision: resume the rounds.
