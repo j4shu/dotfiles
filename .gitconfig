@@ -1,8 +1,14 @@
 [user]
-    name = Jason Shu
+    name = j4shu
     email = shumatt190@gmail.com
 [pull]
     rebase = true
     autoStash = true
 [rebase]
     autoStash = true
+[fetch]
+    prune = true
+[merge]
+    conflictStyle = zdiff3
+[diff]
+    algorithm = histogram
