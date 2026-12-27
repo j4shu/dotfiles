@@ -2,6 +2,9 @@
 
 - Use `yadm` like `git`; the work tree is `$HOME`. `yadm ls-files` (from `~`) lists what's tracked.
 - Add files by explicit path. The repo (`j4shu/dotfiles`) is public: never add secrets, such as `gh/hosts.yml`.
+- To remove a file, run `yadm rm --cached <file>`, which only stops tracking it. If I want it gone from disk too,
+  `trash <file>` after. Never run `yadm rm` without `--cached`: it deletes the real files, and with `-r` a whole
+  folder's.
 - `~/README.md` lists my tools and apps. When you install or remove one, update it.
 
 ## VS Code
