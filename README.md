@@ -1,7 +1,7 @@
 ## [Homebrew](https://brew.sh)
 
 ```bash
-brew install deja eza fd fzf gh git-delta just lazygit mole ripgrep starship uv zoxide zsh-patina
+brew install deja eza fd fzf gh git-delta just lazygit lefthook mole prettier ripgrep starship uv zoxide zsh-patina
 ```
 
 ## Tools
@@ -10,7 +10,8 @@ brew install deja eza fd fzf gh git-delta just lazygit mole ripgrep starship uv 
   - [deja](https://github.com/geo-fer/deja), [eza](https://github.com/eza-community/eza),
     [fd](https://github.com/sharkdp/fd), [fzf](https://github.com/junegunn/fzf), [gh](https://github.com/cli/cli),
     [git-delta](https://github.com/dandavison/delta), [just](https://github.com/casey/just),
-    [lazygit](https://github.com/jesseduffield/lazygit), [mole](https://github.com/tw93/Mole),
+    [lazygit](https://github.com/jesseduffield/lazygit), [lefthook](https://github.com/evilmartians/lefthook),
+    [mole](https://github.com/tw93/Mole), [prettier](https://github.com/prettier/prettier),
     [ripgrep](https://github.com/BurntSushi/ripgrep), [starship](https://github.com/starship/starship),
     [uv](https://github.com/astral-sh/uv), [zoxide](https://github.com/ajeetdsouza/zoxide),
     [zsh-patina](https://github.com/michel-kraemer/zsh-patina)
