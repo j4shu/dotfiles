@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Build the newest stable Cork release from source and install it
+
+set -euo pipefail
+
+cd ~/git/Cork
+git fetch --tags origin
+tag=$(git tag | grep -E '^v[0-9.]+$' | sort -V | tail -1)
+git checkout --detach "$tag"
+
+mise trust .mise.toml
+mise install
+mise exec -- tuist install
+mise exec -- tuist generate --no-open --cache-profile none
+
+xcodebuild build -quiet -workspace Cork.xcworkspace -scheme Self-Compiled -configuration Release \
+  -destination "platform=macOS,arch=$(uname -m)" -derivedDataPath build -skipPackagePluginValidation \
+  CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM=
+
+if pgrep -xq Cork; then osascript -e 'quit app "Cork"'; fi
+if [[ -d /Applications/Cork.app ]]; then trash /Applications/Cork.app; fi
+ditto build/Build/Products/Release/Cork.app /Applications/Cork.app
+echo "Installed Cork $tag"

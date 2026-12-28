@@ -30,6 +30,7 @@ brew install deja eza fd fzf gh just lefthook mole prettier ripgrep starship uv 
 
 - [BetterDisplay](https://betterdisplay.pro)
 - [Claude](https://claude.com/download)
+- [Cork](https://github.com/buresdv/Cork)
 - [Dropbox](https://www.dropbox.com)
 - [Handy](https://handy.computer)
 - [Itsycal](https://www.mowglii.com/itsycal/)
