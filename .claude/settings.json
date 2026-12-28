@@ -8,6 +8,7 @@
   },
   "permissions": {
     "allow": ["Bash", "Read", "Write", "Edit", "WebSearch", "WebFetch", "PowerShell"],
+    "ask": ["Bash(yadm rm *)"],
     "deny": ["Read(~/.playwright-auth.json)"]
   },
   "model": "opus",
