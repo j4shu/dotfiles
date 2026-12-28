@@ -4,7 +4,7 @@
   explicit path.
 - Never run `yadm rm` without `--cached`: it deletes the real files, and with `-r` a whole folder's. To remove a file,
   run `yadm rm --cached <file>`, which only stops tracking it. If I want it gone from disk too, `trash <file>` after.
-- `~/README.md` lists my tools and apps. When you install or remove one, update it.
+- `~/README.md` lists my tools and apps. When you install or remove one, ask to update it.
 
 ## VS Code
 
