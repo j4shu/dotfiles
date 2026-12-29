@@ -23,7 +23,7 @@ brew install deja eza fd fzf gh just lefthook mole prettier ripgrep starship uv 
   - [pin-panel-height](https://github.com/j4shu/pin-panel-height)
 - Claude
   - [Claude Code](https://code.claude.com/docs/en/setup)
-  - [compact-diffs](https://github.com/jacobrakaiFoundation/claude-mods/tree/main/mods/compact-diffs)
+  - [compact-diffs](https://github.com/j4shu/compact-diffs) (git clone into `~/git`)
   - [j4shu/agents](https://github.com/j4shu/agents)
 
 ## Apps
